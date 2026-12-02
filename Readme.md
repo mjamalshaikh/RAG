@@ -1,0 +1,1 @@
+uv pip install --python .venv\Scripts\python.exe llama-index-core==0.14.25 llama-cloud==2.18.0 python-dotenv==1.2.4 llama-index-embeddings-jinaai==0.7.0 llama-index-llms-openrouter==0.6.0 llama-index-vector-stores-qdrant==0.10.4 qdrant-client==1.19.1 fastembed==0.9.0 huggingface-hub==1.33.0 httpx==0.28.1 pypdf==6.20.0
